@@ -1,0 +1,9 @@
+data/
+*.mat
+*.pt
+*.pth
+AE_*/
+*.csv
+.venv/
+__pycache__/
+.env
